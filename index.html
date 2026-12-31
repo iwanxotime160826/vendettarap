@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VENDETTA RAP PAPUA — Live in Semarang | 05 Januari 2027</title>
+  <meta name="description" content="Official ticketing platform untuk konser VENDETTA RAP PAPUA – Live in Semarang, 5 Januari 2027 di PRPP Convention Center Hall A. Regular, VIP, dan Backstage Pass.">
+  <meta name="theme-color" content="#050506">
+
+  <!-- Fonts: Barlow Condensed (Display), Space Grotesk (Body), JetBrains Mono (Meta/Codes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,800;1,900&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Global Film Grain Grunge Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       1. NAVBAR
+       ====================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo" aria-label="Vendetta Rap Papua Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M3 4L10.8 20H13.2L21 4H17.1L12 15.2L6.9 4H3Z" fill="#fff"/>
+            <path d="M12 18.8L10.5 21H13.5L12 18.8Z" fill="#050506"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">VENDETTA</span>
+          <span class="brand-sub">RAP PAPUA</span>
+        </span>
+      </a>
+
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#tickets">Tickets</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="nav-icon-btn" id="openLookupBtn" title="Cek E-Ticket Saya">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M8 15h2"/></svg>
+          <span>Cek Tiket</span>
+        </button>
+        <button type="button" class="nav-icon-btn" id="openAdminBtn" title="Admin Dashboard">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l8 4v6c0 5-3.4 9.7-8 11-4.6-1.3-8-6-8-11V6l8-4z"/></svg>
+          <span>Admin</span>
+        </button>
+        <a href="#booking" class="btn btn-primary btn-sm">BUY TICKET</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Buka Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="Tutup Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <a href="#home" data-drawer-link>Home</a>
+    <a href="#about" data-drawer-link>About</a>
+    <a href="#tickets" data-drawer-link>Tickets</a>
+    <a href="#faq" data-drawer-link>FAQ</a>
+    <a href="#booking" class="btn btn-primary btn-lg" data-drawer-link>BUY TICKET</a>
+    <div style="display:flex;gap:12px;margin-top:8px;">
+      <button type="button" class="btn btn-outline btn-sm" id="mobileLookupBtn">Cek E-Ticket</button>
+      <button type="button" class="btn btn-outline btn-sm" id="mobileAdminBtn">Admin Panel</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- ======================================================================
+         2. HERO SECTION
+         ====================================================================== -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/hero-stage.jpg" alt="" loading="eager">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-smoke hero-smoke-1" aria-hidden="true"></div>
+      <div class="hero-smoke hero-smoke-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-kicker">
+            <span class="pulse-dot"></span>
+            <span>OFFICIAL LIVE CONCERT • SEMARANG 2027</span>
+          </div>
+
+          <p class="hero-subbrand">RAP PAPUA</p>
+
+          <h1 class="hero-title">
+            <span class="line">LOUDER.</span>
+            <span class="line">RAWER.</span>
+            <span class="line line-glow">VENDETTA.</span>
+          </h1>
+
+          <div class="hero-meta-bar">
+            <div class="hero-meta-item">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              <div>
+                <span class="hero-meta-label">Tanggal Konser</span>
+                <span class="hero-meta-val">05 JANUARI 2027</span>
+              </div>
+            </div>
+            <div class="hero-meta-item">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <span class="hero-meta-label">Lokasi Venue</span>
+                <span class="hero-meta-val">SEMARANG, JATENG</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#tickets" class="btn btn-primary btn-lg">
+              <span>GET YOUR TICKET</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#about" class="btn btn-outline btn-lg">EXPLORE SHOW</a>
+          </div>
+
+          <div class="countdown" id="heroCountdown" aria-label="Hitung mundur konser">
+            <div class="cd-box">
+              <span class="cd-num" id="cdDays">00</span>
+              <span class="cd-label">Hari</span>
+            </div>
+            <div class="cd-box">
+              <span class="cd-num" id="cdHours">00</span>
+              <span class="cd-label">Jam</span>
+            </div>
+            <div class="cd-box">
+              <span class="cd-num" id="cdMins">00</span>
+              <span class="cd-label">Menit</span>
+            </div>
+            <div class="cd-box">
+              <span class="cd-num" id="cdSecs">00</span>
+              <span class="cd-label">Detik</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dramatic Poster Visual -->
+        <div class="poster-stage">
+          <div class="hero-poster" id="heroPoster">
+            <img src="assets/poster-visual.jpg" alt="Poster Konser Vendetta Rap Papua Live in Semarang" loading="eager">
+            <div class="poster-overlay">
+              <div class="poster-top">
+                <span class="poster-tag">ONE NIGHT ONLY</span>
+                <span>TOUR 2027 // #SMG</span>
+              </div>
+              <div class="poster-bottom">
+                <div class="poster-eyebrow">LIVE IN CONCERT</div>
+                <h2 class="poster-title">VENDETTA</h2>
+                <div class="poster-sub">RAP PAPUA</div>
+                <div class="poster-foot">
+                  <div>
+                    <div class="poster-date">05 JAN 2027</div>
+                    <div class="poster-city">PRPP HALL A • SEMARANG</div>
+                  </div>
+                  <div class="poster-stamp">17:00 WIB</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diagonal Streetwear Ticker Strip -->
+    <div class="ticker-strip" aria-hidden="true">
+      <div class="ticker-track">
+        <span class="ticker-item">VENDETTA RAP PAPUA <i class="ticker-sep"></i></span>
+        <span class="ticker-item">05 JANUARI 2027 <i class="ticker-sep"></i></span>
+        <span class="ticker-item">LIVE IN SEMARANG <i class="ticker-sep"></i></span>
+        <span class="ticker-item">LOUDER. RAWER. VENDETTA. <i class="ticker-sep"></i></span>
+        <span class="ticker-item">PRPP CONVENTION CENTER <i class="ticker-sep"></i></span>
+        <span class="ticker-item">LIMITED BACKSTAGE PASS <i class="ticker-sep"></i></span>
+        <span class="ticker-item">VENDETTA RAP PAPUA <i class="ticker-sep"></i></span>
+        <span class="ticker-item">05 JANUARI 2027 <i class="ticker-sep"></i></span>
+        <span class="ticker-item">LIVE IN SEMARANG <i class="ticker-sep"></i></span>
+        <span class="ticker-item">LOUDER. RAWER. VENDETTA. <i class="ticker-sep"></i></span>
+        <span class="ticker-item">PRPP CONVENTION CENTER <i class="ticker-sep"></i></span>
+        <span class="ticker-item">LIMITED BACKSTAGE PASS <i class="ticker-sep"></i></span>
+      </div>
+    </div>
+
+    <!-- ======================================================================
+         3. EVENT INFORMATION
+         ====================================================================== -->
+    <section class="section info-section" id="info">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Event Brief</span>
+          <h2 class="section-title">Informasi <span class="text-gradient">Acara</span></h2>
+          <p class="section-desc">Catat tanggal, venue, dan rundown panggung. Pastikan kamu datang sebelum Open Gate untuk pengalaman terbaik tanpa antre panjang.</p>
+        </div>
+
+        <div class="info-grid reveal">
+          <article class="info-card">
+            <div class="info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div class="info-label">Nama Acara</div>
+            <div class="info-value">Vendetta Rap Papua</div>
+            <p class="info-sub">Special Headline Show — Live in Semarang 2027</p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </div>
+            <div class="info-label">Tanggal Konser</div>
+            <div class="info-value">05 Januari 2027</div>
+            <p class="info-sub">Selasa Malam — Satu Malam Eksklusif</p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="info-label">Lokasi Venue</div>
+            <div class="info-value">PRPP Hall A</div>
+            <p class="info-sub">Jl. Anjasmoro Raya, Semarang Barat, Jawa Tengah</p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div class="info-label">Waktu Konser</div>
+            <div class="info-value">17:00 – 23:00 WIB</div>
+            <p class="info-sub">Early Entry Backstage 16:00 WIB • Main Set 20:00 WIB</p>
+          </article>
+        </div>
+
+        <div class="schedule-strip reveal" aria-label="Rundown acara">
+          <div class="sched-item">
+            <div class="sched-time">16:00</div>
+            <div>
+              <div class="sched-title">Backstage Soundcheck</div>
+              <div class="sched-note">Khusus pemegang tiket Backstage</div>
+            </div>
+          </div>
+          <div class="sched-item">
+            <div class="sched-time">17:00</div>
+            <div>
+              <div class="sched-title">Open Gate &amp; Check-In</div>
+              <div class="sched-note">Scan QR Code &amp; tukar gelang</div>
+            </div>
+          </div>
+          <div class="sched-item">
+            <div class="sched-time">18:30</div>
+            <div>
+              <div class="sched-title">Opening DJ &amp; Local Cypher</div>
+              <div class="sched-note">Warm-up Semarang hip-hop crew</div>
+            </div>
+          </div>
+          <div class="sched-item">
+            <div class="sched-time">20:00</div>
+            <div>
+              <div class="sched-title">Vendetta Main Set</div>
+              <div class="sched-note">Full live band &amp; visual stage</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. TICKET SECTION
+         ====================================================================== -->
+    <section class="section tickets-section" id="tickets">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <span class="eyebrow">Official Ticket Tiers</span>
+          <h2 class="section-title">Pilih <span class="text-gradient">Akses Kamu</span></h2>
+          <p class="section-desc">Kuota terbatas untuk menjaga kenyamanan dan energi panggung. Harga sudah bersih tanpa biaya tersembunyi.</p>
+        </div>
+
+        <div class="tickets-grid reveal" id="ticketCardsContainer">
+          <!-- Rendered dynamically from VendettaData so Admin edits update live -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. ABOUT EVENT
+         ====================================================================== -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-img-frame">
+            <img src="assets/about-rapper.jpg" alt="Vendetta Rap Papua tampil live di atas panggung" loading="lazy">
+          </div>
+          <div class="about-float-card">
+            <div class="about-float-num">120+</div>
+            <div class="about-float-text">Menit Non-Stop Raw Bass, Bar Tajam &amp; Energi Panggung</div>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <span class="eyebrow">The Movement</span>
+          <h2 class="section-title">Energi <span class="text-gradient">Timur</span> Mengguncang Semarang.</h2>
+          <p>
+            <strong>Vendetta Rap Papua</strong> bukan sekadar pertunjukan musik—ini adalah pernyataan. Lahir dari jalanan, ritme cepat, lirik jujur tanpa filter, dan kebanggaan kultur hip-hop Papua, setiap bait yang dilepas di atas panggung dirancang untuk menggetarkan dada dari baris depan hingga sudut paling belakang arena.
+          </p>
+          <p>
+            Untuk pertama kalinya dalam skala produksi penuh di <strong>Semarang, Jawa Tengah</strong>, pada <strong>5 Januari 2027</strong>, kami membawa tata suara sub-bass berkekuatan stadion, instalasi lighting neon crimson, visual stage sinematik, serta kolaborasi kejutan bersama kolektif hip-hop Semarang.
+          </p>
+          <p>
+            Dari dentuman drum yang liar hingga momen chorus massal ribuan suara—malam itu akan menjadi salah satu malam hip-hop paling ikonik di awal tahun 2027.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-box">
+              <div class="pillar-num">810</div>
+              <div class="pillar-lbl">Kapasitas Terbatas</div>
+            </div>
+            <div class="pillar-box">
+              <div class="pillar-num">40K</div>
+              <div class="pillar-lbl">Watt Sound System</div>
+            </div>
+            <div class="pillar-box">
+              <div class="pillar-num">01</div>
+              <div class="pillar-lbl">Malam Eksklusif</div>
+            </div>
+          </div>
+
+          <div style="margin-top:32px;display:flex;gap:14px;flex-wrap:wrap;">
+            <a href="#booking" class="btn btn-primary">AMANKAN TIKETMU</a>
+            <a href="#faq" class="btn btn-outline">BACA ATURAN VENUE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. BOOKING SYSTEM
+         ====================================================================== -->
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Instant Checkout</span>
+          <h2 class="section-title">Pesan <span class="text-gradient">Tiket Sekarang</span></h2>
+          <p class="section-desc">Isi data dirimu dengan benar. E-Ticket dengan QR Code akan dikirim dan dapat langsung diunduh setelah pembayaran terkonfirmasi.</p>
+        </div>
+
+        <div class="booking-layout reveal">
+          <form class="booking-card" id="bookingForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group full">
+                <label class="form-label">Kategori Tiket <span>*</span></label>
+                <div class="tier-selector" id="tierSelectorPills">
+                  <!-- Dynamic tier pills -->
+                </div>
+                <select id="bookingTier" class="sr-only" aria-label="Pilih kategori tiket">
+                  <option value="regular">REGULAR</option>
+                  <option value="vip" selected>VIP</option>
+                  <option value="backstage">BACKSTAGE</option>
+                </select>
+                <div class="form-error" id="errTier"></div>
+              </div>
+
+              <div class="form-group full">
+                <label class="form-label" for="bookingName">Nama Lengkap (sesuai identitas) <span>*</span></label>
+                <input type="text" id="bookingName" class="form-control" placeholder="Contoh: Raka Pratama" autocomplete="name" required>
+                <div class="form-error" id="errName"></div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="bookingPhone">Nomor WhatsApp Aktif <span>*</span></label>
+                <input type="tel" id="bookingPhone" class="form-control" placeholder="Contoh: 081234567890" autocomplete="tel" required>
+                <div class="form-error" id="errPhone"></div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="bookingEmail">Alamat Email <span>*</span></label>
+                <input type="email" id="bookingEmail" class="form-control" placeholder="nama@email.com" autocomplete="email" required>
+                <div class="form-error" id="errEmail"></div>
+              </div>
+
+              <div class="form-group full">
+                <label class="form-label" for="bookingQty">Jumlah Tiket (maks. 10 per transaksi) <span>*</span></label>
+                <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+                  <div class="qty-stepper">
+                    <button type="button" class="qty-btn" id="qtyMinus" aria-label="Kurangi jumlah tiket">−</button>
+                    <input type="number" id="bookingQty" class="qty-input" value="1" min="1" max="10" readonly>
+                    <button type="button" class="qty-btn" id="qtyPlus" aria-label="Tambah jumlah tiket">+</button>
+                  </div>
+                  <span class="mono" style="font-size:0.75rem;color:var(--text-muted);" id="qtyStockHint">Sisa kuota tersedia</span>
+                </div>
+                <div class="form-error" id="errQty"></div>
+              </div>
+            </div>
+
+            <div style="margin-top:24px;padding-top:20px;border-top:1px solid var(--border-subtle);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+              <p style="margin:0;font-size:0.82rem;color:var(--text-muted);max-width:340px;">
+                Dengan melanjutkan checkout, kamu menyetujui syarat penukaran gelang &amp; aturan konser Vendetta Rap Papua 2027.
+              </p>
+              <button type="submit" class="btn btn-primary btn-lg" id="checkoutBtn">
+                <span>CHECKOUT &amp; BAYAR</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </form>
+
+          <!-- Sticky Price Summary -->
+          <aside class="summary-card" aria-label="Ringkasan Pembayaran">
+            <div class="summary-head">
+              <h3 class="summary-title">Ringkasan Order</h3>
+              <span class="mono" style="font-size:0.68rem;color:var(--red-bright);">LIVE TOTAL</span>
+            </div>
+
+            <div class="summary-event">
+              <div class="summary-event-name">VENDETTA RAP PAPUA</div>
+              <div class="summary-event-meta">05 JAN 2027 • PRPP HALL A SEMARANG</div>
+            </div>
+
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span>Kategori Tiket</span>
+                <strong id="sumTierName">VIP</strong>
+              </div>
+              <div class="summary-row">
+                <span>Harga Satuan</span>
+                <strong id="sumUnitPrice">Rp200.000</strong>
+              </div>
+              <div class="summary-row">
+                <span>Jumlah Tiket</span>
+                <strong id="sumQty">1 tiket</strong>
+              </div>
+              <div class="summary-row">
+                <span>Biaya Layanan</span>
+                <strong style="color:#4ade80;">GRATIS (Rp0)</strong>
+              </div>
+            </div>
+
+            <div class="summary-total">
+              <span class="summary-total-lbl">Total Bayar</span>
+              <span class="summary-total-val" id="sumTotal">Rp200.000</span>
+            </div>
+
+            <button type="button" class="btn btn-outline btn-block btn-sm" id="summaryLookupBtn">
+              Sudah punya pesanan? Cek E-Ticket
+            </button>
+
+            <div class="summary-trust">
+              <span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                QR Code Terenkripsi
+              </span>
+              <span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                Terbit Instan
+              </span>
+              <span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                Multi-Payment
+              </span>
+            </div>
+          </aside>
+        </div>
+
+        <!-- 7. Supported Payment Methods Preview Strip -->
+        <div class="payment-preview-strip reveal" aria-label="Metode Pembayaran Tersedia">
+          <div class="pay-preview-card">
+            <span class="mono" style="font-size:0.68rem;color:var(--red-bright);letter-spacing:0.14em;">01 // INSTANT</span>
+            <h4>QRIS Nasional</h4>
+            <p>Scan langsung dari aplikasi bank atau e-wallet mana saja. Verifikasi cepat dan kode QR terenkripsi otomatis.</p>
+          </div>
+          <div class="pay-preview-card">
+            <span class="mono" style="font-size:0.68rem;color:var(--orange);letter-spacing:0.14em;">02 // VIRTUAL ACCOUNT</span>
+            <h4>Transfer Bank</h4>
+            <p>Mendukung BCA, Mandiri, dan BNI Virtual Account dengan instruksi lengkap dan tombol salin nomor VA satu klik.</p>
+          </div>
+          <div class="pay-preview-card">
+            <span class="mono" style="font-size:0.68rem;color:#fff;letter-spacing:0.14em;">03 // DIGITAL WALLET</span>
+            <h4>E-Wallet Favorit</h4>
+            <p>Bayar praktis melalui GoPay, OVO, DANA, atau ShopeePay langsung dari smartphone kamu dalam hitungan detik.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         9. FAQ
+         ====================================================================== -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <span class="eyebrow">Need To Know</span>
+          <h2 class="section-title">Pertanyaan <span class="text-gradient">Umum</span></h2>
+          <p class="section-desc">Semua hal penting seputar pembelian tiket, pembayaran, refund, penukaran gelang, dan akses lokasi acara di Semarang.</p>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       10. FOOTER
+       ====================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M3 4L10.8 20H13.2L21 4H17.1L12 15.2L6.9 4H3Z" fill="#fff"/>
+                <path d="M12 18.8L10.5 21H13.5L12 18.8Z" fill="#050506"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">VENDETTA</span>
+              <span class="brand-sub">RAP PAPUA</span>
+            </span>
+          </a>
+          <p class="footer-bio">
+            LOUDER. RAWER. VENDETTA. — Tur konser hip-hop independen paling intens dari Papua, siap membakar panggung PRPP Convention Center Semarang pada 5 Januari 2027.
+          </p>
+          <div class="social-row">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram Vendetta Rap Papua">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="TikTok Vendetta Rap Papua">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Navigasi</h5>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#info">Informasi Acara</a></li>
+            <li><a href="#tickets">Kategori Tiket</a></li>
+            <li><a href="#about">About Event</a></li>
+            <li><a href="#booking">Booking Form</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Layanan Tiket</h5>
+          <ul class="footer-links">
+            <li><button type="button" id="footerLookupBtn" style="color:inherit;text-align:left;padding:0;">Cek E-Ticket Saya</button></li>
+            <li><a href="#tickets">Regular — Rp100.000</a></li>
+            <li><a href="#tickets">VIP — Rp200.000</a></li>
+            <li><a href="#tickets">Backstage — Rp350.000</a></li>
+            <li><button type="button" id="footerAdminBtn" style="color:var(--red-bright);text-align:left;padding:0;">Admin Dashboard</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Kontak Resmi</h5>
+          <ul class="footer-links">
+            <li>WhatsApp: <strong style="color:#fff;">+62 812-2900-2027</strong></li>
+            <li>Email: <strong style="color:#fff;">tickets@vendettarappapua.id</strong></li>
+            <li>Instagram: <strong style="color:#fff;">@vendettarappapua</strong></li>
+            <li>TikTok: <strong style="color:#fff;">@vendettarappapua</strong></li>
+            <li>PRPP Hall A, Semarang Barat, Jawa Tengah</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2027 VENDETTA RAP PAPUA. ALL RIGHTS RESERVED.</span>
+        <span>LIVE IN SEMARANG • 05 JANUARI 2027 • OFFICIAL PROMOTER PLATFORM</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       7. PAYMENT MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="paymentModal" aria-hidden="true" role="dialog" aria-labelledby="payModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="mono" style="font-size:0.66rem;color:var(--red-bright);letter-spacing:0.16em;">STEP 2 // PAYMENT GATEWAY</span>
+          <h3 class="modal-title" id="payModalTitle">Selesaikan Pembayaran</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="paymentModal" aria-label="Tutup Pembayaran">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="paymentModalBody">
+        <!-- Dynamic payment view -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       8. E-TICKET MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="eticketModal" aria-hidden="true" role="dialog" aria-labelledby="eticketModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="mono" style="font-size:0.66rem;color:#4ade80;letter-spacing:0.16em;">OFFICIAL DIGITAL PASS</span>
+          <h3 class="modal-title" id="eticketModalTitle">E-Ticket Kamu Siap!</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="eticketModal" aria-label="Tutup E-Ticket">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="eticketModalBody">
+        <!-- Dynamic E-Ticket -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       ORDER LOOKUP MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="lookupModal" aria-hidden="true" role="dialog" aria-labelledby="lookupModalTitle">
+    <div class="modal-panel narrow">
+      <div class="modal-header">
+        <div>
+          <span class="mono" style="font-size:0.66rem;color:var(--red-bright);letter-spacing:0.16em;">FIND YOUR PASS</span>
+          <h3 class="modal-title" id="lookupModalTitle">Cek E-Ticket</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="lookupModal" aria-label="Tutup Pencarian">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p style="margin:0 0 16px;color:var(--text-secondary);font-size:0.9rem;">
+          Masukkan <strong>Kode Booking</strong> (contoh: <code>VND-SMG-8421</code>) atau alamat email saat pembelian.
+        </p>
+        <form id="lookupForm" style="display:flex;gap:10px;">
+          <input type="text" id="lookupQuery" class="form-control" placeholder="VND-SMG-8421 atau email" required>
+          <button type="submit" class="btn btn-primary btn-sm">CARI</button>
+        </form>
+        <div class="lookup-result" id="lookupResult"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       ADMIN DASHBOARD OVERLAY
+       ====================================================================== -->
+  <div class="admin-overlay" id="adminOverlay" aria-hidden="true">
+    <!-- Login View -->
+    <div class="admin-login-screen" id="adminLoginScreen">
+      <div class="admin-login-card">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;">
+          <div class="brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M3 4L10.8 20H13.2L21 4H17.1L12 15.2L6.9 4H3Z" fill="#fff"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">ADMIN</span>
+              <span class="brand-sub">BOX OFFICE</span>
+            </span>
+          </div>
+          <button type="button" class="modal-close" id="closeAdminLoginBtn" aria-label="Kembali ke Website">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <h2 class="display" style="font-size:2rem;margin:0 0 8px;">Promoter Access</h2>
+        <p style="color:var(--text-secondary);font-size:0.9rem;margin:0 0 22px;">
+          Masuk untuk mengelola pesanan tiket, validasi QR Code, kuota venue, dan laporan pendapatan konser.
+        </p>
+
+        <form id="adminLoginForm">
+          <div class="form-group" style="margin-bottom:14px;">
+            <label class="form-label" for="adminPinInput">Admin Passcode</label>
+            <input type="password" id="adminPinInput" class="form-control" placeholder="Masukkan passcode admin" required>
+            <div class="form-error" id="adminLoginError"></div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">MASUK DASHBOARD</button>
+        </form>
+
+        <div style="margin-top:18px;padding:12px 14px;background:rgba(255,255,255,0.03);border:1px solid var(--border-subtle);border-radius:6px;display:flex;align-items:center;justify-content:space-between;gap:10px;">
+          <span class="mono" style="font-size:0.7rem;color:var(--text-muted);">Demo passcode: <strong style="color:#fff;">vendetta2027</strong></span>
+          <button type="button" class="mini-btn" id="adminQuickFillBtn">Isi &amp; Masuk</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Admin Shell -->
+    <div class="admin-shell" id="adminShell" style="display:none;">
+      <div class="admin-topbar">
+        <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
+          <span class="brand-name" style="font-size:1.35rem;">VENDETTA <span class="text-red">BOX OFFICE</span></span>
+          <div class="admin-tabs" id="adminTabs">
+            <button type="button" class="admin-tab active" data-tab="overview">Overview</button>
+            <button type="button" class="admin-tab" data-tab="orders">Pesanan</button>
+            <button type="button" class="admin-tab" data-tab="tiers">Kuota &amp; Harga</button>
+            <button type="button" class="admin-tab" data-tab="checkin">Check-In Gate</button>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button type="button" class="btn btn-outline btn-sm" id="adminResetDemoBtn">Reset Demo</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="adminLogoutBtn">Keluar</button>
+        </div>
+      </div>
+
+      <div class="admin-content" id="adminContent">
+        <!-- Rendered dynamically by js/admin.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/qr.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
